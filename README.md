@@ -4,7 +4,9 @@
 ![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shasank%20Sai&fontSize=45&fontColor=ffffff)
 <!-- PROFILE PICTURE -->
 <p align="center">
-  <img src="./developer-banner.png" width="100%" alt="Developer Banner"/>
+  <img src="./developer-banner.png"
+       width="100%"
+       alt="Mugada Sashank Sai - Data Science and AI Developer Banner"/>
 </p>
 
 <h2 align="center">🚀 Aspiring Data Scientist | AI Engineer</h2>
